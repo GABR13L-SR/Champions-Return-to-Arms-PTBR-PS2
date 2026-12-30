@@ -1,5 +1,6 @@
 Tradução PT-BR — Champions: Return to Arms (PlayStation 2)
 
+
 Versão do Patch: 1.0
 Idioma Original: Inglês (USA)
 Idioma Traduzido: Português do Brasil (PT-BR)
